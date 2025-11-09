@@ -1,0 +1,3 @@
+- UFW default deny inbound; only OpenSSH allowed
+- redis.conf: bind 127.0.0.1 ::1, protected-mode yes, requirepass <set>
+- appendonly yes, appendfsync everysec

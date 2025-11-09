@@ -1,0 +1,3 @@
+SET: 0.00SET: 62111.80 requests per second
+GET: 54590.91GET: 54945.05 requests per second
+
